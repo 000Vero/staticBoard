@@ -71,9 +71,9 @@ var boards = await pb.collection("boards").getList(1, itemsPerPage, {
 const swiper = new Swiper(".swiper", {
     // Optional parameters
     direction: "horizontal",
+    loop: true,
+    centeredSlides: true,
     slidesPerView: 2,
-    freeMode: true,
-    centeredSlides: false,
 
     keyboard: {
         enabled: true
@@ -164,10 +164,6 @@ for (var i = 1; i <= boards.totalPages; i++) {
         //boardList.innerHTML += template;
     }
     
-    boardSlides.push("<div class=\"card swiper-slide is-shadowless\">");
-    boardSlides.push("<div class=\"card swiper-slide is-shadowless\">");
-    boardSlides.push("<div class=\"card swiper-slide is-shadowless\">");
-
     document.getElementById("progressBar").style.display = "none";
 
     swiper.appendSlide(boardSlides);
