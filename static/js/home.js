@@ -73,7 +73,7 @@ const swiper = new Swiper(".swiper", {
     direction: "horizontal",
     slidesPerView: 2,
     freeMode: true,
-    centeredSlides: true,
+    centeredSlides: false,
 
     keyboard: {
         enabled: true
@@ -163,6 +163,10 @@ for (var i = 1; i <= boards.totalPages; i++) {
         boardSlides = boardSlides.concat(template);
         //boardList.innerHTML += template;
     }
+    
+    boardSlides.push("<div class=\"card swiper-slide is-shadowless\">");
+    boardSlides.push("<div class=\"card swiper-slide is-shadowless\">");
+    boardSlides.push("<div class=\"card swiper-slide is-shadowless\">");
 
     document.getElementById("progressBar").style.display = "none";
 
